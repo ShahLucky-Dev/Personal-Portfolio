@@ -1,4 +1,3 @@
-/* ==================== 1. 3D ROLE SLOT-FLIPPER ==================== */
 const roles = [
   "Frontend Developer",
   "React.js Developer",
